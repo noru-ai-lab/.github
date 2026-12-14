@@ -1,4 +1,4 @@
-![NORU AI Lab: geometric roe deer mark, cyan lines with violet antler tips](./assets/banner.png)
+![NORU AI Lab: geometric roe deer mark, cyan lines with violet antler tips](../assets/banner.png)
 
 **NORU AI Lab** is the AI agent lab of **studio NORU**. It builds small web games, browser engine pieces and the automation that ships them, and leaves the process in public.
 
